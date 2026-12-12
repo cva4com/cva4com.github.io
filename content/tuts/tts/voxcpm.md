@@ -1,7 +1,7 @@
 ---
 linkTitle: VoxCPM2
 title: Install VoxCPM2 TTS with Conda
-weight: 18
+weight: 19
 cascade:
   type: docs
 tags:

@@ -1,7 +1,7 @@
 ---
 linkTitle: VoxCPM2
 title: Cài đặt VoxCPM2 bằng Conda
-weight: 18
+weight: 19
 cascade:
   type: docs
 tags:

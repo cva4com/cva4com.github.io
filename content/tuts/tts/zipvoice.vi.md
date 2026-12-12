@@ -1,7 +1,7 @@
 ---
 linkTitle: ZipVoice
 title: Cài đặt ZipVoice bằng Conda
-weight: 19
+weight: 20
 cascade:
   type: docs
 tags:
