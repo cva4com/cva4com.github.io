@@ -290,6 +290,18 @@
                 href="https://cva4.com/vi/tuts/tts/supertonic-3/"
                 />
   </url><url>
+    <loc>https://cva4.com/vi/tuts/tts/vietvoice/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://cva4.com/tuts/tts/vietvoice/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="https://cva4.com/vi/tuts/tts/vietvoice/"
+                />
+  </url><url>
     <loc>https://cva4.com/vi/tuts/tts/voxcpm/</loc>
     <xhtml:link
                 rel="alternate"
@@ -1032,6 +1044,30 @@
                 rel="alternate"
                 hreflang="vi"
                 href="https://cva4.com/vi/tags/tts/"
+                />
+  </url><url>
+    <loc>https://cva4.com/vi/tags/vietvoice/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://cva4.com/tags/vietvoice/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="https://cva4.com/vi/tags/vietvoice/"
+                />
+  </url><url>
+    <loc>https://cva4.com/vi/tags/vietvoice-tts/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://cva4.com/tags/vietvoice-tts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="https://cva4.com/vi/tags/vietvoice-tts/"
                 />
   </url><url>
     <loc>https://cva4.com/vi/tags/voxcpm2/</loc>
