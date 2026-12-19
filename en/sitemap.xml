@@ -266,18 +266,6 @@
                 href="https://cva4.com/tuts/tts/sopro/"
                 />
   </url><url>
-    <loc>https://cva4.com/tuts/tts/miniconda/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="vi"
-                href="https://cva4.com/vi/tuts/tts/miniconda/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://cva4.com/tuts/tts/miniconda/"
-                />
-  </url><url>
     <loc>https://cva4.com/tuts/tts/supertonic-3/</loc>
     <xhtml:link
                 rel="alternate"
@@ -288,6 +276,18 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://cva4.com/tuts/tts/supertonic-3/"
+                />
+  </url><url>
+    <loc>https://cva4.com/tuts/tts/vieneu/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="https://cva4.com/vi/tuts/tts/vieneu/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://cva4.com/tuts/tts/vieneu/"
                 />
   </url><url>
     <loc>https://cva4.com/tuts/tts/vietvoice/</loc>
@@ -324,6 +324,18 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://cva4.com/tuts/tts/zipvoice/"
+                />
+  </url><url>
+    <loc>https://cva4.com/tuts/tts/miniconda/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="https://cva4.com/vi/tuts/tts/miniconda/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://cva4.com/tuts/tts/miniconda/"
                 />
   </url><url>
     <loc>https://cva4.com/tuts/</loc>
@@ -1056,6 +1068,30 @@
                 rel="alternate"
                 hreflang="en"
                 href="https://cva4.com/tags/tts/"
+                />
+  </url><url>
+    <loc>https://cva4.com/tags/vieneu/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="https://cva4.com/vi/tags/vieneu/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://cva4.com/tags/vieneu/"
+                />
+  </url><url>
+    <loc>https://cva4.com/tags/vieneu-tts/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="https://cva4.com/vi/tags/vieneu-tts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://cva4.com/tags/vieneu-tts/"
                 />
   </url><url>
     <loc>https://cva4.com/tags/vietvoice/</loc>
