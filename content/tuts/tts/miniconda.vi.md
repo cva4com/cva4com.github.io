@@ -1,7 +1,7 @@
 ---
 linkTitle: Miniconda
 title: Cài đặt Miniconda
-weight: 17
+weight: 22
 prev: /tts
 # next: /tts/kokoro
 cascade:

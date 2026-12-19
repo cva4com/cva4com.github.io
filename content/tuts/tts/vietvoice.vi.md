@@ -1,7 +1,7 @@
 ---
 linkTitle: VietVoice
 title: Cài đặt VietVoice-TTS bằng Conda
-weight: 18
+weight: 19
 cascade:
   type: docs
 tags:
@@ -48,15 +48,15 @@ ONNX Runtime không phát hành bản build riêng cho từng tag `cuXXX` như P
 
 {{< tabs >}}
 
-  {{< tab name="CPU only" >}}
+{{< tab name="CPU only" >}}
 | Mức yêu cầu | CPU | RAM |
 | :--- | :--- | :--- |
 | Tối thiểu | Intel Core i3 hoặc AMD Ryzen 3 | 8 GB |
 | Khuyến nghị | Intel Core i5 hoặc AMD Ryzen 5 | 16 GB |
 | Hiệu năng cao | Intel Core i7/i9 hoặc AMD Ryzen 7/9 | 32 GB |
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="NVIDIA" >}}
+{{< tab name="NVIDIA" >}}
 [Install PyTorch for NVIDIA](https://pytorch.org/get-started/locally/)
 ![PyTorch](/images/2026/pytorch.png)
 
@@ -67,16 +67,16 @@ nvidia-smi
 ```
 
 ![PyTorch](/images/2026/nvidia-smi.png)
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="AMD" >}}
+{{< tab name="AMD" >}}
 [Install PyTorch for ROCm](https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/frameworks/pytorch/install.html)
 ![PyTorch](/images/2026/ROCm.png)
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="Apple Silicon" >}}
+{{< tab name="Apple Silicon" >}}
 PyTorch có thể được cài đặt và sử dụng trên macOS. Tùy thuộc vào hệ thống và khả năng của GPU, trải nghiệm của bạn khi sử dụng PyTorch trên macOS có thể khác biệt về thời gian xử lý.
-  {{< /tab >}}
+{{< /tab >}}
 
 {{< /tabs >}}
 
@@ -118,8 +118,8 @@ pip index versions torch --index-url https://download.pytorch.org/whl/cu118
 
 ## Video hướng dẫn
 
-Sắp ra mắt!
-<!-- {{< youtube RyjC3iA5lzs >}} -->
+<!-- Sắp ra mắt! -->
+{{< youtube ieaixmJObRY >}}
 
 
 ## Bước 1. Cài đặt Miniconda
@@ -133,7 +133,7 @@ Liên kết trực tiếp: https://anaconda.com/api/installers/Miniconda3-latest
 Liên kết trực tiếp: https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-arm64.exe
 
 > Cài đặt [Miniconda trên Windows](https://cva4.com/vi/tuts/tts/miniconda/)
-  {{< /tab >}}
+{{< /tab >}}
 
   {{< tab name="Mac" >}}
 Tải xuống Miniconda: https://www.anaconda.com/download/success?reg=skipped
@@ -141,7 +141,7 @@ Tải xuống Miniconda: https://www.anaconda.com/download/success?reg=skipped
 Liên kết trực tiếp: https://anaconda.com/api/installers/Miniconda3-latest-MacOSX-arm64.pkg
 
 > Cài đặt [Miniconda trên MacOS](https://cva4.com/vi/tuts/tts/miniconda/#c%c3%a0i-%c4%91%e1%ba%b7t-tr%c3%aan-macoslinux)
-  {{< /tab >}}
+{{< /tab >}}
 
   {{< tab name="Linux" >}}
 Tải xuống Miniconda: https://www.anaconda.com/download/success?reg=skipped
@@ -150,7 +150,7 @@ Liên kết trực tiếp: https://repo.anaconda.com/miniconda/Miniconda3-latest
 Liên kết trực tiếp: https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-aarch64.sh
 
 > Cài đặt [Miniconda trên Linux](https://cva4.com/vi/tuts/tts/miniconda/#c%c3%a0i-%c4%91%e1%ba%b7t-tr%c3%aan-macoslinux)
-  {{< /tab >}}
+{{< /tab >}}
 
 {{< /tabs >}}
 
@@ -161,7 +161,7 @@ Tạo tệp environment.yml:
 
 {{< tabs >}}
 
-  {{< tab name="CPU only" >}}
+{{< tab name="CPU only" >}}
 ```yml
 name: vietvoicetts
 channels:
@@ -189,9 +189,9 @@ dependencies:
       # ONNX Support
       - onnxruntime
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="NVIDIA" >}}
+{{< tab name="NVIDIA" >}}
 ```yml
 name: vietvoicetts
 channels:
@@ -224,13 +224,13 @@ dependencies:
       # This is for CUDA 13.x
       # - onnxruntime-gpu[cuda,cudnn]>=1.27
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="AMD" >}}
+{{< tab name="AMD" >}}
 > Sắp ra mắt!
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="Apple Silicon" >}}
+{{< tab name="Apple Silicon" >}}
 ```yml
 name: vietvoicetts
 channels:
@@ -258,7 +258,7 @@ dependencies:
       # ONNX Support
       - onnxruntime
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
 {{< /tabs >}}
 

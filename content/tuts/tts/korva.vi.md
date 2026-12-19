@@ -71,7 +71,7 @@ Liên kết trực tiếp: https://anaconda.com/api/installers/Miniconda3-latest
 Liên kết trực tiếp: https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-arm64.exe
 
 > Cài đặt [Miniconda trên Windows](https://cva4.com/vi/tuts/tts/miniconda/)
-  {{< /tab >}}
+{{< /tab >}}
 
   {{< tab name="Mac" >}}
 Tải xuống Miniconda: https://www.anaconda.com/download/success?reg=skipped
@@ -79,7 +79,7 @@ Tải xuống Miniconda: https://www.anaconda.com/download/success?reg=skipped
 Liên kết trực tiếp: https://anaconda.com/api/installers/Miniconda3-latest-MacOSX-arm64.pkg
 
 > Cài đặt [Miniconda trên MacOS](https://cva4.com/vi/tuts/tts/miniconda/#c%c3%a0i-%c4%91%e1%ba%b7t-tr%c3%aan-macoslinux)
-  {{< /tab >}}
+{{< /tab >}}
 
   {{< tab name="Linux" >}}
 Tải xuống Miniconda: https://www.anaconda.com/download/success?reg=skipped
@@ -88,7 +88,7 @@ Liên kết trực tiếp: https://repo.anaconda.com/miniconda/Miniconda3-latest
 Liên kết trực tiếp: https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-aarch64.sh
 
 > Cài đặt [Miniconda trên Linux](https://cva4.com/vi/tuts/tts/miniconda/#c%c3%a0i-%c4%91%e1%ba%b7t-tr%c3%aan-macoslinux)
-  {{< /tab >}}
+{{< /tab >}}
 
 {{< /tabs >}}
 
@@ -99,7 +99,7 @@ Tạo tệp environment.yml:
 
 {{< tabs >}}
 
-  {{< tab name="CPU only" >}}
+{{< tab name="CPU only" >}}
 ```yml
 name: korvatts
 channels:
@@ -115,9 +115,9 @@ dependencies:
       # Install KorvaTTS directly from PyPI
       - korvatts
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="NVIDIA" >}}
+{{< tab name="NVIDIA" >}}
 ```yml
 name: korvatts
 channels:
@@ -143,13 +143,13 @@ dependencies:
       # Install KorvaTTS directly from PyPI
       - korvatts
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="AMD" >}}
+{{< tab name="AMD" >}}
 > Sắp ra mắt!
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="Apple Silicon" >}}
+{{< tab name="Apple Silicon" >}}
 ```yml
 name: korvatts
 channels:
@@ -165,7 +165,7 @@ dependencies:
       # Install KorvaTTS directly from PyPI
       - korvatts
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
 {{< /tabs >}}
 

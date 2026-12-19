@@ -72,7 +72,7 @@ Direct link: https://anaconda.com/api/installers/Miniconda3-latest-Windows-x86_6
 Direct link: https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-arm64.exe
 
 > How to [Install Miniconda on Windows](https://cva4.com/tuts/tts/miniconda/)
-  {{< /tab >}}
+{{< /tab >}}
 
   {{< tab name="Mac" >}}
 Download Miniconda: https://www.anaconda.com/download/success?reg=skipped
@@ -80,7 +80,7 @@ Download Miniconda: https://www.anaconda.com/download/success?reg=skipped
 Direct link: https://anaconda.com/api/installers/Miniconda3-latest-MacOSX-arm64.pkg
 
 > How to [Install Miniconda on MacOS](https://cva4.com/tuts/tts/miniconda/#install-miniconda-on-macos)
-  {{< /tab >}}
+{{< /tab >}}
 
   {{< tab name="Linux" >}}
 Download Miniconda: https://www.anaconda.com/download/success?reg=skipped
@@ -89,7 +89,7 @@ Direct link: https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.
 Direct link: https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-aarch64.sh
 
 > How to [Install Miniconda on Linux](https://cva4.com/tuts/tts/miniconda/#install-miniconda-on-linux)
-  {{< /tab >}}
+{{< /tab >}}
 
 {{< /tabs >}}
 
@@ -100,7 +100,7 @@ Create an environment.yml file
 
 {{< tabs >}}
 
-  {{< tab name="CPU only" >}}
+{{< tab name="CPU only" >}}
 ```yml
 name: korvatts
 channels:
@@ -116,9 +116,9 @@ dependencies:
       # Install KorvaTTS directly from PyPI
       - korvatts
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="NVIDIA" >}}
+{{< tab name="NVIDIA" >}}
 ```yml
 name: korvatts
 channels:
@@ -144,13 +144,13 @@ dependencies:
       # Install KorvaTTS directly from PyPI
       - korvatts
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="AMD" >}}
+{{< tab name="AMD" >}}
 > Coming soon!
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="Apple Silicon" >}}
+{{< tab name="Apple Silicon" >}}
 ```yml
 name: korvatts
 channels:
@@ -166,7 +166,7 @@ dependencies:
       # Install KorvaTTS directly from PyPI
       - korvatts
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
 {{< /tabs >}}
 

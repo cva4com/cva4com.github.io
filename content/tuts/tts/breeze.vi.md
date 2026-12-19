@@ -31,15 +31,15 @@ Website: https://breezeblue.ai
 
 {{< tabs >}}
 
-  {{< tab name="CPU only" >}}
+{{< tab name="CPU only" >}}
 | Mức yêu cầu | CPU | RAM |
 | :--- | :--- | :--- |
 | Tối thiểu | Intel Core i3 hoặc AMD Ryzen 3 | 8 GB |
 | Khuyến nghị | Intel Core i5 hoặc AMD Ryzen 5 | 16 GB |
 | Hiệu năng cao | Intel Core i7/i9 hoặc AMD Ryzen 7/9 | 32 GB |
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="NVIDIA" >}}
+{{< tab name="NVIDIA" >}}
 [Install PyTorch for NVIDIA](https://pytorch.org/get-started/locally/)
 ![PyTorch](/images/2026/pytorch.png)
 
@@ -50,33 +50,33 @@ nvidia-smi
 ```
 
 ![PyTorch](/images/2026/nvidia-smi.png)
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="AMD" >}}
+{{< tab name="AMD" >}}
 [Install PyTorch for ROCm](https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/frameworks/pytorch/install.html)
 ![PyTorch](/images/2026/ROCm.png)
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="Apple Silicon" >}}
+{{< tab name="Apple Silicon" >}}
 PyTorch có thể được cài đặt và sử dụng trên macOS. Tùy thuộc vào hệ thống và khả năng của GPU, trải nghiệm của bạn khi sử dụng PyTorch trên macOS có thể khác biệt về thời gian xử lý.
-  {{< /tab >}}
+{{< /tab >}}
 
 {{< /tabs >}}
 
 | Môi trường | Chạy lệnh để cài đặt  | Kiến trúc |
 | :-- | :-- | :-- |
-| CPU only  | `pip3 install torch torchvision` | IA-32 and Intel 64 |
-| Apple Silicon | `pip3 install torch torchvision` | |
+| CPU only  | `pip3 install torch torchaudio` | IA-32 and Intel 64 |
+| Apple Silicon | `pip3 install torch torchaudio` | |
 | AMD ROCm | [Install PyTorch for ROCm](https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/frameworks/pytorch/install.html) | |
-| CUDA 11.8 | `pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118` | Kepler/Maxwell → Ada Lovelace, Hopper |
-| CUDA 12.1 | `pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121` | Kepler/Maxwell → Ada Lovelace, Hopper |
-| CUDA 12.4 | `pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124` | Kepler/Maxwell → Ada Lovelace, Hopper |
-| CUDA 12.6 | `pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu126` | Maxwell → Hopper |
-| CUDA 12.8 | `pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128` | Volta → Blackwell |
-| CUDA 12.9 | `pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu129` | Volta → Blackwell |
-| CUDA 13.0 | `pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu130` | Turing → Blackwell |
-| CUDA 13.2 | `pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu132` | Turing → Blackwell |
-| CUDA 13.4 | `pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu134` | Turing → Blackwell |
+| CUDA 11.8 | `pip3 install torch torchaudio --index-url https://download.pytorch.org/whl/cu118` | Kepler/Maxwell → Ada Lovelace, Hopper |
+| CUDA 12.1 | `pip3 install torch torchaudio --index-url https://download.pytorch.org/whl/cu121` | Kepler/Maxwell → Ada Lovelace, Hopper |
+| CUDA 12.4 | `pip3 install torch torchaudio --index-url https://download.pytorch.org/whl/cu124` | Kepler/Maxwell → Ada Lovelace, Hopper |
+| CUDA 12.6 | `pip3 install torch torchaudio --index-url https://download.pytorch.org/whl/cu126` | Maxwell → Hopper |
+| CUDA 12.8 | `pip3 install torch torchaudio --index-url https://download.pytorch.org/whl/cu128` | Volta → Blackwell |
+| CUDA 12.9 | `pip3 install torch torchaudio --index-url https://download.pytorch.org/whl/cu129` | Volta → Blackwell |
+| CUDA 13.0 | `pip3 install torch torchaudio --index-url https://download.pytorch.org/whl/cu130` | Turing → Blackwell |
+| CUDA 13.2 | `pip3 install torch torchaudio --index-url https://download.pytorch.org/whl/cu132` | Turing → Blackwell |
+| CUDA 13.4 | `pip3 install torch torchaudio --index-url https://download.pytorch.org/whl/cu134` | Turing → Blackwell |
 
 Các phiên bản PyTorch khả dụng:
 
@@ -120,7 +120,7 @@ Liên kết trực tiếp: https://anaconda.com/api/installers/Miniconda3-latest
 Liên kết trực tiếp: https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-arm64.exe
 
 > Cài đặt [Miniconda trên Windows](https://cva4.com/vi/tuts/tts/miniconda/)
-  {{< /tab >}}
+{{< /tab >}}
 
   {{< tab name="Mac" >}}
 Tải xuống Miniconda: https://www.anaconda.com/download/success?reg=skipped
@@ -128,7 +128,7 @@ Tải xuống Miniconda: https://www.anaconda.com/download/success?reg=skipped
 Liên kết trực tiếp: https://anaconda.com/api/installers/Miniconda3-latest-MacOSX-arm64.pkg
 
 > Cài đặt [Miniconda trên MacOS](https://cva4.com/vi/tuts/tts/miniconda/#c%c3%a0i-%c4%91%e1%ba%b7t-tr%c3%aan-macoslinux)
-  {{< /tab >}}
+{{< /tab >}}
 
   {{< tab name="Linux" >}}
 Tải xuống Miniconda: https://www.anaconda.com/download/success?reg=skipped
@@ -137,7 +137,7 @@ Liên kết trực tiếp: https://repo.anaconda.com/miniconda/Miniconda3-latest
 Liên kết trực tiếp: https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-aarch64.sh
 
 > Cài đặt [Miniconda trên Linux](https://cva4.com/vi/tuts/tts/miniconda/#c%c3%a0i-%c4%91%e1%ba%b7t-tr%c3%aan-macoslinux)
-  {{< /tab >}}
+{{< /tab >}}
 
 {{< /tabs >}}
 
@@ -148,7 +148,7 @@ Tạo tệp environment.yml:
 
 {{< tabs >}}
 
-  {{< tab name="CPU only" >}}
+{{< tab name="CPU only" >}}
 ```yml
 name: breezetts
 channels:
@@ -179,9 +179,9 @@ dependencies:
       - huggingface_hub
       - modelscope
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="NVIDIA" >}}
+{{< tab name="NVIDIA" >}}
 ```yml
 name: breezetts
 channels:
@@ -213,13 +213,13 @@ dependencies:
       - huggingface_hub
       - modelscope
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="AMD" >}}
+{{< tab name="AMD" >}}
 > Coming soon!
-  {{< /tab >}}
+{{< /tab >}}
 
-  {{< tab name="Apple Silicon" >}}
+{{< tab name="Apple Silicon" >}}
 ```yml
 name: breezetts
 channels:
@@ -250,7 +250,7 @@ dependencies:
       - huggingface_hub
       - modelscope
 ```
-  {{< /tab >}}
+{{< /tab >}}
 
 {{< /tabs >}}
 
