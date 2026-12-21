@@ -135,8 +135,8 @@ Note:
 
 ## Video tutorial
 
-Coming soon!
-<!-- {{< youtube RyjC3iA5lzs >}} -->
+<!-- Coming soon! -->
+{{< youtube XUmena6PI_c >}}
 
 
 ### Which installation method to use?
@@ -213,6 +213,7 @@ dependencies:
       - gradio==5.49.1
 
       # Install the VieNeu-TTS from source (editable mode)
+      # - vieneu
       - -e .
 ```
 {{< /tab >}}
@@ -243,6 +244,7 @@ dependencies:
       - gradio==5.49.1
 
       # Install the VieNeu-TTS from source (editable mode)
+      # - vieneu
       - -e .
 ```
 {{< /tab >}}
@@ -271,6 +273,7 @@ dependencies:
       - gradio==5.49.1
 
       # Install the VieNeu-TTS from source (editable mode)
+      # - vieneu
       - -e .
 ```
 {{< /tab >}}

@@ -132,8 +132,8 @@ Lưu ý:
 
 ## Video hướng dẫn
 
-Sắp ra mắt!
-<!-- {{< youtube RyjC3iA5lzs >}} -->
+<!-- Sắp ra mắt! -->
+{{< youtube XUmena6PI_c >}}
 
 
 ### Nên dùng cách cài đặt nào?
@@ -210,6 +210,7 @@ dependencies:
       - gradio==5.49.1
 
       # Cài VieNeu-TTS từ mã nguồn Github (chế độ editable)
+      # - vieneu
       - -e .
 ```
 {{< /tab >}}
@@ -240,6 +241,7 @@ dependencies:
       - gradio==5.49.1
 
       # Cài VieNeu-TTS từ mã nguồn Github (chế độ editable)
+      # - vieneu
       - -e .
 ```
 {{< /tab >}}
@@ -264,10 +266,11 @@ dependencies:
 
   - pip
   - pip:
-      # Pin Gradio 5.49.1; Gradio 6 breaks the web interface
+      # Ghim Gradio 5.49.1; Gradio 6 làm lỗi giao diện web
       - gradio==5.49.1
 
-      # Install the VieNeu-TTS from source (editable mode)
+      # Cài VieNeu-TTS từ mã nguồn Github (chế độ editable)
+      # - vieneu
       - -e .
 ```
 {{< /tab >}}
