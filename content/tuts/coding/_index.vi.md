@@ -6,6 +6,7 @@ prev: /tts
 next: /tts/tts-open-weights
 sidebar:
   open: true
+description: "Các trợ lý lập trình AI miễn phí tốt nhất năm 2026: mã nguồn mở, dùng khóa API riêng, không cần đăng ký. Kèm hướng dẫn cài Cline và OpenCode."
 ---
 
 Các phần mềm hỗ trợ lập trình AI miễn phí tốt nhất năm 2026 (Mã nguồn mở, BYOK, không cần đăng ký)

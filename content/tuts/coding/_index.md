@@ -6,6 +6,7 @@ prev: /tts
 next: /tts/tts-open-weights
 sidebar:
   open: true
+description: "The best free AI coding agents in 2026: open source, bring your own key, no subscription. Quick verdicts and setup guides for Cline and OpenCode."
 ---
 
 Best Free AI Coding Agents in 2026 (Open Source, BYOK, No Subscription)

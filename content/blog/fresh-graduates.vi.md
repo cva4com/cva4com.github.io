@@ -10,6 +10,7 @@ tags:
   - Fresh Graduates
 excludeSearch: false
 draft: false
+description: "19 thách thức sinh viên mới tốt nghiệp thường gặp khi tìm việc làm và cách vượt qua từng thách thức."
 ---
 
 ![Mind map](/images/2025/fresh-graduates.png)

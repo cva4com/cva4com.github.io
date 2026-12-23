@@ -1,5 +1,6 @@
 ---
 title: "Blog"
+description: "Blog CVA4: định dạng CV, mẫu CV một trang, kinh nghiệm tìm việc cho sinh viên mới tốt nghiệp và tin tức thị trường lao động."
 ---
 
 <div style="text-align: center; margin-top: 1em;">

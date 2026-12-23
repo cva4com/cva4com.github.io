@@ -1,6 +1,7 @@
 ---
 title: About
 toc: false
+description: "CVA4 offers free, professional A4 CV templates that are simple to use, so you can build a strong resume without design skills."
 ---
 
 Welcome to CVA4 – a platform specializing in providing professional and free A4 CV templates. We aim to help you stand out in your job search, with the motto "Try for the day you don't need to introduce yourself anymore!" The website is designed to be simple and user-friendly, focusing on helping users create high-quality resumes without requiring complex design skills.

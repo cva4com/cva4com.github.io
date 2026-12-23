@@ -10,6 +10,7 @@ tags:
   - hiring apocalypse
 excludeSearch: false
 draft: false
+description: "Chủ tịch FED Jerome Powell nói việc làm mới gần như bằng không. AI ảnh hưởng thế nào đến người tìm việc?"
 ---
 
 > Đây là lần hiếm hoi một quan chức cấp trong chính phủ Mỹ thừa nhận tác động tiêu cực của công nghệ AI với thị trường lao động.

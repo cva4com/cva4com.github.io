@@ -15,6 +15,7 @@ tags:
   - One-page
   - Templates
 excludeSearch: false
+description: "So sánh 12 trang web tạo CV trực tuyến tốt nhất và chọn mẫu CV một trang phù hợp để ứng tuyển."
 ---
 
 Mọi người đều biết rằng viết sơ yếu lý lịch có thể tốn thời gian và khó khăn. Đó là lý do tại sao tôi dành thời gian để kiểm tra và đánh giá kỹ lưỡng các trình tạo sơ yếu lý lịch trực tuyến hàng đầu.

@@ -117,6 +117,18 @@ menu:
 params:
   description: CV in A4 page, Computer Vision and more
 
+  # Ảnh mặc định khi chia sẻ link (Open Graph, Twitter Card). Từng trang ghi đè bằng `images` trong front matter.
+  images:
+    - images/cva4-og.png
+
+  # Sitemap được khai báo trong robots.txt. Các site con là repo riêng nhưng robots.txt chỉ có hiệu lực ở gốc tên miền.
+  robotsSitemaps:
+    - sitemap.xml
+    - gym/sitemap-index.xml
+    - rubik/sitemap-index.xml
+    - lotto/sitemap.xml
+    - sleep/sitemap.xml
+
   externalLinkDecoration: true
 
   navbar:

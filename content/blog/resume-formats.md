@@ -19,6 +19,7 @@ tags:
   - Templates
 excludeSearch: false
 draft: false
+description: "Compare the 4 best resume formats, see when to use chronological, functional or combination layouts, and pick the right one for you."
 ---
 
 ![Resume Formats](/images/2024/best-resume-formats.jpg)

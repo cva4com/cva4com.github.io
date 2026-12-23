@@ -12,6 +12,7 @@ tags:
   - Get a Job
 excludeSearch: false
 draft: false
+description: "Why is it so hard to get a job after college? Six common reasons fresh graduates struggle, with practical tips to overcome each one."
 ---
 
 ![Fresh Graduates](/images/2025/woman-wearing-regalia-holding-her-degree-graduation.jpg)

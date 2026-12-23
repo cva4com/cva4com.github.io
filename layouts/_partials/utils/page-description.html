@@ -1,0 +1,12 @@
+{{- /* Ghi đè bản của theme hextra: bỏ tiêu đề mục và cắt tóm tắt tự động còn khoảng 155 ký tự để dùng làm meta description. */ -}}
+{{ with .Description | plainify | htmlUnescape -}}
+  {{ . -}}
+{{ else -}}
+  {{ if .IsHome -}}
+    {{ with .Site.Params.description | plainify | htmlUnescape -}}
+      {{ . -}}
+    {{ end -}}
+  {{ else -}}
+    {{ .Summary | replaceRE `(?s)<h[1-6].*?</h[1-6]>` "" | plainify | htmlUnescape | chomp | replaceRE `\s+` " " | strings.TrimSpace | truncate 155 -}}
+  {{ end -}}
+{{ end -}}

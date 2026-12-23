@@ -5,6 +5,7 @@ prev: /tts
 next: /tts/tts-open-weights
 sidebar:
   open: true
+description: "Compare text-to-speech models and learn how to install open-source TTS such as Kokoro, F5-TTS, Chatterbox and VieNeu on your own computer."
 ---
 
 ## Speech Arena Leaderboard

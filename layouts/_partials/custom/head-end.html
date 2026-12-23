@@ -1,0 +1,38 @@
+{{- /* SEO bổ sung cho theme hextra: hreflang, og:site_name, og:locale, dữ liệu có cấu trúc schema.org. */ -}}
+<meta property="og:site_name" content="{{ site.Title }}" />
+<meta property="og:locale" content="{{ if eq site.Language.Lang "vi" }}vi_VN{{ else }}en_US{{ end }}" />
+{{- if not .Params.noindex }}
+{{- if .IsTranslated }}
+{{- range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" />
+{{- if eq .Language.Lang "en" }}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
+{{- end }}
+{{- end }}
+{{- end }}
+{{- $home := site.Home.Permalink }}
+{{- $org := dict "@type" "Organization" "name" site.Title "url" ("" | absURL) "logo" ("android-chrome-512x512.png" | absURL) }}
+{{- $data := slice }}
+{{- if .IsHome }}
+  {{- $data = $data | append (dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" $home "description" .Description "inLanguage" site.Language.Lang "publisher" $org) }}
+{{- else }}
+  {{- $items := slice (dict "@type" "ListItem" "position" 1 "name" site.Title "item" $home) }}
+  {{- range .Ancestors.Reverse }}
+    {{- if not .IsHome }}
+      {{- $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" .LinkTitle "item" .Permalink) }}
+    {{- end }}
+  {{- end }}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" .Title "item" .Permalink) }}
+  {{- $data = $data | append (dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items) }}
+  {{- if and .IsPage (in (slice "blog" "tuts") .Section) }}
+    {{- $article := dict "@context" "https://schema.org" "@type" (cond (eq .Section "blog") "BlogPosting" "TechArticle") "headline" .Title "description" (partial "utils/page-description.html" .) "url" .Permalink "mainEntityOfPage" .Permalink "inLanguage" site.Language.Lang "author" $org "publisher" $org "image" (index (.Params.images | default site.Params.images) 0 | absURL) }}
+    {{- if not .Date.IsZero }}
+      {{- $article = merge $article (dict "datePublished" (.Date.Format "2006-01-02T15:04:05-07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05-07:00")) }}
+    {{- end }}
+    {{- $data = $data | append $article }}
+  {{- end }}
+{{- end }}
+{{- range $data }}
+<script type="application/ld+json">{{ . | jsonify | safeJS }}</script>
+{{- end }}
+{{- end }}

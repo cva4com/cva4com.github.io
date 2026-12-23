@@ -10,6 +10,7 @@ tags:
   - hiring apocalypse
 excludeSearch: false
 draft: false
+description: "Fed Chair Jerome Powell says job creation is pretty close to zero. What the AI hiring slowdown means for job seekers."
 ---
 
 ![Jerome Powell, chairman of the US Federal Reserve, during a news conference following a Federal Open Market Committee (FOMC) meeting in Washington, DC, US, on Wednesday, Oct. 29, 2025.](/images/2025/GettyImages-2243495092-e1761841097658.jpg)

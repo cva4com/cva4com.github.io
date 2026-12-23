@@ -5,6 +5,7 @@ prev: /tts
 next: /tts/tts-open-weights
 sidebar:
   open: true
+description: "So sánh các mô hình chuyển văn bản thành giọng nói và cách cài đặt TTS mã nguồn mở như Kokoro, F5-TTS, Chatterbox, VieNeu trên máy của bạn."
 ---
 
 ## Bảng xếp hạng

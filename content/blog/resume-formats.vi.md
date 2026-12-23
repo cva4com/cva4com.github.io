@@ -19,6 +19,7 @@ tags:
   - Templates
 excludeSearch: false
 draft: false
+description: "So sánh 4 định dạng CV tốt nhất, khi nào nên dùng kiểu theo thời gian, theo kỹ năng hay kết hợp, và cách chọn kiểu phù hợp với bạn."
 ---
 
 ![Resume Formats](/images/2024/best-resume-formats.jpg)
