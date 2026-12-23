@@ -1,1 +1,8 @@
 User-agent: *
+Allow: /
+
+Sitemap: https://cva4.com/sitemap.xml
+Sitemap: https://cva4.com/gym/sitemap-index.xml
+Sitemap: https://cva4.com/rubik/sitemap-index.xml
+Sitemap: https://cva4.com/lotto/sitemap.xml
+Sitemap: https://cva4.com/sleep/sitemap.xml
